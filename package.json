@@ -1,0 +1,20 @@
+{
+  "name": "debangsu",
+  "version": "1.0.1",
+  "description": "My CLI Flex",
+  "type": "module",
+  "bin": {
+    "debangsu": "./bin/index.js"
+  },
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0",
+    "figlet": "^1.9.4",
+    "inquirer": "^13.1.0",
+    "open": "^11.0.0"
+  },
+  "files": [
+    "bin"
+  ]
+}
